@@ -1,0 +1,60 @@
+DEMO_MATCH = {
+    "id": "demo",
+    "title": "Mumbai Strikers vs Bengaluru Titans — Live T20",
+    "format": "T20",
+    "venue": "Krikbuzz Arena, Mumbai",
+    "team_a": "Mumbai Strikers",
+    "team_b": "Bengaluru Titans",
+    "team_a_short": "MST",
+    "team_b_short": "BLT",
+    "max_overs": 20,
+    "toss_winner": "Mumbai Strikers",
+    "toss_decision": "bat",
+}
+
+TEAM_SQUADS = {
+    "Mumbai Strikers": {
+        "batters": [
+            "R. Sharma",
+            "I. Kishan",
+            "S. Yadav",
+            "T. Varma",
+            "H. Pandya",
+            "T. David",
+            "N. Dhir",
+            "M. Santner",
+            "D. Chahar",
+            "J. Bumrah",
+            "T. Boult",
+        ],
+        "bowlers": [
+            "J. Bumrah",
+            "T. Boult",
+            "H. Pandya",
+            "D. Chahar",
+            "M. Santner",
+        ],
+    },
+    "Bengaluru Titans": {
+        "batters": [
+            "V. Kohli",
+            "P. Salt",
+            "R. Patidar",
+            "L. Livingstone",
+            "J. Sharma",
+            "T. David",
+            "K. Pandya",
+            "B. Kumar",
+            "J. Hazlewood",
+            "Y. Dayal",
+            "S. Sharma",
+        ],
+        "bowlers": [
+            "J. Hazlewood",
+            "B. Kumar",
+            "Y. Dayal",
+            "K. Pandya",
+            "L. Livingstone",
+        ],
+    },
+}
