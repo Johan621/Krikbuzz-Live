@@ -1,8 +1,20 @@
-# Krikbuzz Live — Phase 9 Independent Production Readiness Audit
+# Krikbuzz Live — Production Readiness Audit (Phases 9–11)
+
+> **Reconciliation Notice (Updated 2026-12-24):**
+> Sections 1–8 below preserve the **historical Phase 9/10 snapshot** from before Docker Desktop and `GEMINI_API_KEY` were configured locally. Several items marked "untested" or "pending" in Sections 1–8 were subsequently **resolved and executed live** in **Section 9 (Phase 11)** and **Section 10 (Post-Configuration Verification with `gemini-3-flash-preview`)**. Refer to Sections 9–10 for the current authoritative status.
+>
+> **Verification Evidence Legend:**
+> - **Independently Executed (Real Infra):** Docker PostgreSQL 16, Redis 7, 2 backend instances, Playwright Chromium (Desktop + Mobile), live `gemini-3-flash-preview` commentary & clean moderation.
+> - **Mocked / Unit Tests:** `test_redis_rate_limiter_uses_atomic_lua_and_falls_back` (fake Redis client), `test_gemini_provider_header_parsing_and_error_handling` (mocked `httpx.AsyncClient`), `test_replay_live_buffer_prevents_overtaking_and_duplicates` (`FakeWS`).
+> - **Deterministic Fallbacks:** Abusive chat moderation (`provider=rules`), `Ask the Match` grounded fallback (`provider=grounded-engine`), and commentary fallback (`provider=fallback`) when Gemini times out or is rate-limited.
+
+---
+
+## Historical Snapshot — Phase 9
 
 **Audit Date:** 2026-12-24
 **Auditor Role:** Independent Principal Engineer & Competition Evaluator
-**Environment:** Windows, Python 3.14.7, Node v24.19.0, SQLite WAL (local), in-memory Pub/Sub fallback, `GEMINI_API_KEY` unset, Docker/Podman/PostgreSQL/Redis **not installed** locally.
+**Environment (at Phase 9 time):** Windows, Python 3.14.7, Node v24.19.0, SQLite WAL (local), in-memory Pub/Sub fallback, `GEMINI_API_KEY` unset, Docker/Podman/PostgreSQL/Redis **not installed** locally. *(Superseded by Sections 9–10.)*
 
 ---
 
